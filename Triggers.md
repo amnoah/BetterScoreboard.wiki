@@ -131,3 +131,7 @@ During the onLoad() stage of plugin loading, you will have to create an instance
 You can register the trigger by using the TriggerManager.registerTrigger(String name, Trigger trigger) method.
 
 Now your trigger will be accessible from BetterScoreboard's configuration by setting a scoreboard's trigger as the name you specified!
+
+## Important Note:
+
+Adding this Trigger will not make the user check if they can run the board on applicable events. To do that you must cycle through the BoardUser objects and call .checkBoards().
