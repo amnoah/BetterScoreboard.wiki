@@ -21,7 +21,7 @@ Example of how to create a new scoreboard:
 scoreboards:
   - "newBoard"
 
-newboard:
+newBoard:
 ```
 
 ## Essential Scoreboard Options
