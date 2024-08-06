@@ -12,6 +12,11 @@ Trigger name: default
 
 This trigger allows any player to run the scoreboard and has no associated configuration options.
 
+Example:
+```yml
+trigger: default
+```
+
 ## Permission Trigger
 
 Trigger name: permission
@@ -20,6 +25,12 @@ Config options:
 - permission - A permission node that players must have to use the scoreboard.
 
 This trigger allows any player with the configured permission node to run the scoreboard.
+
+Example:
+```yml
+trigger: permission
+permission: "example.permission"
+```
 
 ## World Whitelist
 
@@ -30,6 +41,14 @@ Config options:
 
 This trigger allows any player inside one of the configured worlds to run the scoreboard.
 
+Example:
+```yml
+trigger: world_whitelist
+worlds:
+  - "world"
+  - "world_nether"
+```
+
 ## World Blacklist
 
 Trigger name: world_blacklist
@@ -38,6 +57,14 @@ Config options:
 - worlds - A list of worlds that the player must be outside of to use the scoreboard.
 
 This trigger allows any player outside of the configured worlds to run the scoreboard.
+
+Example:
+```yml
+trigger: world_blacklist
+worlds:
+  - "world"
+  - "world_nether"
+```
 
 ## World Whitelist and Permission
 
@@ -49,6 +76,15 @@ Config options:
 
 This trigger allows any player who is inside of one of the configured worlds and who has the configured permission node to run the scoreboard.
 
+Example:
+```yml
+trigger: world_whitelist_and_permission
+permission: "example.permission"
+worlds:
+  - "world"
+  - "world_nether"
+```
+
 ## World Blacklist and Permission
 
 Trigger name: world_blacklist_and_permission
@@ -58,6 +94,15 @@ Config options:
 - worlds - A list of worlds that the player must be outside of to use the scoreboard.
 
 This trigger allows any player who is outside of the configured worlds and who has the configured permission node to run the scoreboard.
+
+Example:
+```yml
+trigger: world_blacklist_and_permission
+permission: "example.permission"
+worlds:
+  - "world"
+  - "world_nether"
+```
 
 # Creating Your Own Triggers
 
