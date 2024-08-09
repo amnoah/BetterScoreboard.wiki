@@ -12,4 +12,4 @@ For more information about the conditions section of the config, please check th
 
 # Scoreboards
 
-For information about the scoreboards section of the config, please check the [Scoreboards Config wiki](https://github.com/amnoah/BetterScoreboard/wiki/Scoreboards-Config).
+For information about the scoreboards section of the config, please check the [Scoreboards Config wiki](https://github.com/amnoah/BetterScoreboard/wiki/Scoreboards).
