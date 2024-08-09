@@ -3,15 +3,22 @@
 This is a scoreboard plugin written for Spigot and all of its forks that supports 1.20.3 and above. This is far from the
 most feature-packed scoreboard plugin, but it's simple and should be functional enough for most servers.
 
+This project makes heavy use of [PacketEvents](https://github.com/retrooper/packetevents) and 
+[sharkbyte-scoreboard](https://github.com/amnoah/sharkbyte-scoreboard).
+
 ## Features
 - Unlimited character support on all lines.
 - Fully packet based.
 - Scoreboard updating is run fully async.
 - Non-flicker scoreboard updates.
 - 10 built-in placeholders.
+- Conditional placeholders.
 - PlaceholderAPI support.
 - Ability to have multiple scoreboards.
 - Ability to activate certain scoreboards via certain triggers.
+- Per-world scoreboards.
+- Permission-based scoreboards.
+- Combinations of per-world and permission-based scoreboards.
 - Scoreboard weight, so only the highest will activate.
 - Per-line update speed.
 - Option to randomly select lines.
