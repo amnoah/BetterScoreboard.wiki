@@ -12,16 +12,14 @@ More information about it is available [here](https://github.com/amnoah/BetterSc
 
 ### Registering
 
-To create a new Scoreboard, we need to add its name both to the scoreboards node and to its own node.
+To create a new Scoreboard, we need to add it as a node to the scoreboards node.
 
 ### Creating Example
 
 Example of how to create a new scoreboard:
 ```yml
 scoreboards:
-  - "newBoard"
-
-newBoard:
+  newboard:
 ```
 
 ## Essential Scoreboard Options
@@ -48,13 +46,11 @@ For more information on how to use Triggers please check the [Trigger wiki page]
 
 ```yml
 scoreboards:
-  - "newBoard"
-
-newBoard:
-  weight: 10
-  hide-numbers: true
-  trigger: permission
-  permission: "example.permission"
+  newboard:
+    weight: 10
+    hide-numbers: true
+    trigger: permission
+    permission: "example.permission"
 ```
 
 # Title/Lines
@@ -85,20 +81,18 @@ These can include [placeholders](https://github.com/amnoah/BetterScoreboard/wiki
 
 ```yml
 scoreboards:
-  - "newBoard"
+  newboard:
+    weight: 10
+    hide-numbers: true
+    trigger: permission
+    permission: "example.permission"
 
-newBoard:
-  weight: 10
-  hide-numbers: true
-  trigger: permission
-  permission: "example.permission"
-
-  title:
-    random: false
-    animation-speed: 100
-    animation:
-      - "&1This is a title!"
-      - "&9This is a title!"
+    title:
+      random: false
+      animation-speed: 100
+      animation:
+        - "&1This is a title!"
+        - "&9This is a title!"
 ```
 
 ## Adding Line Animations
@@ -131,52 +125,50 @@ These can include [placeholders](https://github.com/amnoah/BetterScoreboard/wiki
 
 ```yml
 scoreboards:
-  - "newBoard"
+  newboard:
+    weight: 10
+    hide-numbers: true
+    trigger: permission
+    permission: "example.permission"
 
-newBoard:
-  weight: 10
-  hide-numbers: true
-  trigger: permission
-  permission: "example.permission"
+    title:
+      random: false
+      animation-speed: 100
+      animation:
+        - "&1This is a title!"
+        - "&9This is a title!"
 
-  title:
-    random: false
-    animation-speed: 100
-    animation:
-      - "&1This is a title!"
-      - "&9This is a title!"
+    line1:
+      random: false
+      animation-speed: -1
+      animation:
+        - "&1Welcome %displayname%."
 
-  line1:
-    random: false
-    animation-speed: -1
-    animation:
-      - "&1Welcome %displayname%."
+    line2:
+      random: true
+      animation-speed: 2000
+      animation:
+        - "&cThis line updates every &4100 &cseconds."
+        - "&4This line updates every &c100 &4seconds."
 
-  line2:
-    random: true
-    animation-speed: 2000
-    animation:
-      - "&cThis line updates every &4100 &cseconds."
-      - "&4This line updates every &c100 &4seconds."
+    line3:
+      random: false
+      animation-speed: 10
+      animation:
+        - "&cLine3"
+        - "&bLine3"
 
-  line3:
-    random: false
-    animation-speed: 10
-    animation:
-      - "&cLine3"
-      - "&bLine3"
+    line4:
+      random: true
+      animation-speed: 100
+      animation:
+        - "&c&lThis line randomly selects,"
+        - "&b&lWhich is extremely cool,"
+        - "&a&lDont you agree?"
 
-  line4:
-    random: true
-    animation-speed: 100
-    animation:
-      - "&c&lThis line randomly selects,"
-      - "&b&lWhich is extremely cool,"
-      - "&a&lDont you agree?"
-
-  line5:
-    random: false
-    animation-speed: 100
-    animation:
-      - "&1And your ping is %ping%."
+    line5:
+      random: false
+      animation-speed: 100
+      animation:
+        - "&1And your ping is %ping%."
 ```
