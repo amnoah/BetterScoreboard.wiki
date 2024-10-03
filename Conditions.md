@@ -1,18 +1,18 @@
 # What is a Condition?
 
-A condition is a way of putting certain text if a placeholder is a certain value.
+A condition is a way to perform a certain task given that a placeholder gives a certain value.
 
-Not all placeholders are user friendly (like `world_nether` as an output of %world% or `CREATIVE` as an output of %gamemode%), so you can display friendlier text in place of these when applicable (like `Nether` and `Creative`).
+This can be used to make placeholders user-friendly (like displayed `Nether` when the output of `%world%` is actually `world_nether`) or to make lines on the scoreboard hide/display in given scenarios.
 
-# Conditions Config
+# Writing Conditions
 
-## Creating
+## Creating Conditional Placeholders
 
 ### Registering
 
-To create a new Condition, we need to add it as a node to the conditions node.
+To create a new Conditional Placeholder, we need to add it as a node to the conditions node.
 
-### Creating Example
+### Conditional Placeholder Example
 
 Example of how to create a new condition:
 ```yml
@@ -20,7 +20,7 @@ conditions:
   newcondition:
 ```
 
-## Essential Condition Options
+## Essential Conditional Placeholder Options
 
 Next, we have to add the following to the condition:
 
@@ -68,6 +68,26 @@ conditions:
       - "%world% -| end"
 ```
 
+## Creating Conditional Lines
+
+To create a conditional line, simply add the node for [criteria](https://github.com/amnoah/BetterScoreboard/wiki/Conditions#criteria) underneath your left-aligned/right-aligned node. You can also include the [mode](https://github.com/amnoah/BetterScoreboard/wiki/Conditions#mode), but it will be automatically assumed to be `AND` if not specified.
+
+### Conditional Line Example
+
+```yml
+      left-aligned:
+        speed: -1
+        text: 
+          - "This will always display!"
+
+      right-aligned:
+        mode: OR
+        criteria:
+          - "%world% -| nether"
+        speed: -1
+        text: 
+          - "This will only display in the nether!"
+```
 
 # Condition Checks
 
