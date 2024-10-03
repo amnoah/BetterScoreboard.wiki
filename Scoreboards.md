@@ -126,6 +126,12 @@ This is a list of strings that should be displayed as the line.
 
 These can include [placeholders](https://github.com/amnoah/BetterScoreboard/wiki/Placeholders) to substitute applicable text into the message.
 
+If you wish to have a blank line, make sure to define a left-aligned or right-aligned side and put the text as the following:
+```yml
+text:
+  - ""
+```
+
 ### Adding Line Animations Example
 
 ```yml
