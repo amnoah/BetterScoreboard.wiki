@@ -8,6 +8,8 @@ This can be used to make placeholders user-friendly (like displayed `Nether` whe
 
 ## Creating Conditional Placeholders
 
+A conditional placeholder is a placeholder that will display one set of text if the criteria attached to it evaluates as true or a different set of text if it evaluates to false. Conditional placeholders can specify multiple criteria and can reference other conditional placeholders, allowing for in-depth evaluation to display certain text.
+
 ### Registering
 
 To create a new Conditional Placeholder, we need to add it as a node to the conditions node.
@@ -69,6 +71,8 @@ conditions:
 ```
 
 ## Creating Conditional Lines
+
+A conditional line is a line that will only display if given criteria evaluates to true. If it evaluates to false and the other side also evaluates to false (or doesn't exist) the line will not display on the board at all.
 
 To create a conditional line, simply add the node for [criteria](https://github.com/amnoah/BetterScoreboard/wiki/Conditions#criteria) underneath your left-aligned/right-aligned node. You can also include the [mode](https://github.com/amnoah/BetterScoreboard/wiki/Conditions#mode), but it will be automatically assumed to be `AND` if not specified.
 
