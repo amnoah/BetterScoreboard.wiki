@@ -134,4 +134,4 @@ Now your trigger will be accessible from BetterScoreboard's configuration by set
 
 ## Important Note:
 
-Adding this Trigger will not make the user check if they can run the board on applicable events. To do that you must cycle through the BoardUser objects and call .checkBoards().
+Adding this Trigger will not make the user check if they can run the board on applicable events. To do that you must cycle through the DisplayUser objects and call .checkDisplays().
