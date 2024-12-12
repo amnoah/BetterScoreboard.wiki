@@ -6,7 +6,7 @@ To create a new Boss Bar, we need to add it as a node to the boss-bars node.
 
 ### Creating Example
 
-Example of how to create a new scoreboard:
+Example of how to create a new boss bar:
 ```yml
 boss-bars:
   newbar:
@@ -14,7 +14,7 @@ boss-bars:
 
 ## Essential Boss Bar Options
 
-Next, we have to add the following to the scoreboard:
+Next, we have to add the following to the boss bar:
 
 ### weight
 
