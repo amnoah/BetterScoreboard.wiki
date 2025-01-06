@@ -22,9 +22,13 @@ This represents how important the board is. If a player qualifies for 2 boards, 
 
 This is an integer value.
 
-### trigger
+### criteria
 
-For more information on how to use Triggers please check the [Trigger wiki page](https://github.com/amnoah/BetterScoreboard/wiki/Triggers).
+To determine whether a player is allowed to have a boss bar displayed, BetterScoreboard uses a placeholder-based system called conditions. You can read more about criteria [here](https://github.com/amnoah/BetterScoreboard/wiki/Conditions#criteria).
+
+### mode
+
+This determines how the criteria should be handled. You can read more about the mode [here](https://github.com/amnoah/BetterScoreboard/wiki/Conditions#mode).
 
 ### Essential Scoreboard Options Example
 
@@ -32,8 +36,8 @@ For more information on how to use Triggers please check the [Trigger wiki page]
 scoreboards:
   newboard:
     weight: 10
-    trigger: permission
-    permission: "example.permission"
+    criteria:
+      - "permission:example.permission"
 ```
 
 # Title/Lines
@@ -66,8 +70,8 @@ These can include [placeholders](https://github.com/amnoah/BetterScoreboard/wiki
 scoreboards:
   newboard:
     weight: 10
-    trigger: permission
-    permission: "example.permission"
+    criteria:
+      - "permission:example.permission"
 
     title:
       random: false
@@ -89,8 +93,8 @@ A non-sequential jump will result in lines not being read. (Example: lin1, line2
 scoreboards:
   newboard:
     weight: 10
-    trigger: permission
-    permission: "example.permission"
+    criteria:
+      - "permission:example.permission"
 
     title:
       random: false
@@ -138,8 +142,8 @@ text:
 scoreboards:
   newboard:
     weight: 10
-    trigger: permission
-    permission: "example.permission"
+    criteria:
+      - "permission:example.permission"
 
     title:
       random: false
