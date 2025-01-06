@@ -56,6 +56,6 @@ This is an integer representing the current amount of players in this player's c
 
 # PlaceholderAPI Placeholders
 
-If you install [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/), you can then use placeholders built using it!
+On the Spigot/Paper (and forks)/Folia platform, BetterScoreboard includes support for [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/). With the plugin installed, you can install and use placeholders built using it!
 
 To view all PlaceholderAPI placeholders and how to download them, please view their wiki [here](https://wiki.placeholderapi.com/users/placeholder-list).
