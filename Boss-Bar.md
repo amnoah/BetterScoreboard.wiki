@@ -22,9 +22,13 @@ This represents how important the bar is. If a player qualifies for 2 bars, one 
 
 This is an integer value.
 
-### trigger
+### criteria
 
-For more information on how to use Triggers please check the [Trigger wiki page](https://github.com/amnoah/BetterScoreboard/wiki/Triggers).
+To determine whether a player is allowed to have a boss bar displayed, BetterScoreboard uses a placeholder-based system called conditions. You can read more about criteria [here](https://github.com/amnoah/BetterScoreboard/wiki/Conditions#criteria).
+
+### mode
+
+This determines how the criteria should be handled. You can read more about the mode [here](https://github.com/amnoah/BetterScoreboard/wiki/Conditions#mode).
 
 ### Essential Boss Bar Options Example
 
@@ -32,8 +36,8 @@ For more information on how to use Triggers please check the [Trigger wiki page]
 boss-bars:
   newbar:
     weight: 10
-    trigger: permission
-    permission: "example.permission"
+    criteria:
+      - "permission:example.permission"
 ```
 
 # Animations
@@ -66,8 +70,8 @@ These can include [placeholders](https://github.com/amnoah/BetterScoreboard/wiki
 boss-bars:
   newbar:
     weight: 10
-    trigger: permission
-    permission: "example.permission"
+    criteria:
+      - "permission:example.permission"
 
     text:
       random: false
@@ -112,8 +116,8 @@ The following are valid options:
 boss-bars:
   newbar:
     weight: 10
-    trigger: permission
-    permission: "example.permission"
+    criteria:
+      - "permission:example.permission"
 
     text:
       random: false
@@ -164,8 +168,8 @@ The following are valid options:
 boss-bars:
   newbar:
     weight: 10
-    trigger: permission
-    permission: "example.permission"
+    criteria:
+      - "permission:example.permission"
 
     text:
       random: false
@@ -216,8 +220,8 @@ This is a list of floats that represent the health of the bar. 1.0 is 100% healt
 boss-bars:
   newbar:
     weight: 10
-    trigger: permission
-    permission: "example.permission"
+    criteria:
+      - "permission:example.permission"
 
     text:
       random: false
