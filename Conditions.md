@@ -34,13 +34,13 @@ If the mode is set to "AND", all criteria must be true for the true message to b
 
 If no mode is specified, it will be assumed to be in "AND" mode. 
 
-### yes
+### yes-result
 
 This is the message that should be displayed by the placeholder if it is determined that the player meets the criteria. This can include placeholders and color codes.
 
 You can reference other conditional placeholders in here too!
 
-### no
+### no-result
 
 This is the message that should be displayed by the placeholder if it is determined that the player does not meet the criteria. This can include placeholders and color codes.
 
@@ -63,8 +63,8 @@ Alternatively, if you would like to check for a permission you could just write 
 conditions:
   newcondition:
     mode: OR
-    yes: "&aYou are not in the overworld!"
-    no: "&aYou are in the overworld!"
+    yes-result: "&aYou are not in the overworld!"
+    no-result: "&aYou are in the overworld!"
     criteria:
       - "%world% -| nether"
       - "%world% -| end"
