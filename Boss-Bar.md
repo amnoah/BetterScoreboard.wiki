@@ -189,7 +189,7 @@ boss-bars:
     division:
       random: true
       speed: 60
-      color:
+      division:
         - 20
         - 1
 ```
@@ -241,14 +241,14 @@ boss-bars:
     division:
       random: true
       speed: 60
-      color:
+      division:
         - 20
         - 1
 
     health:
       random: false
       speed: 5
-      color:
+      health:
         - 1.0
         - 0.75
         - 0.5
