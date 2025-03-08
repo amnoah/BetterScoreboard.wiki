@@ -2,14 +2,13 @@
 
 ### Registering
 
-To create a new Boss Bar, we need to add it as a node to the boss-bars node.
+To create a new Boss Bar, we need to add it as a node in the boss-bars.yml file.
 
 ### Creating Example
 
 Example of how to create a new boss bar:
 ```yml
-boss-bars:
-  newbar:
+newbar:
 ```
 
 ## Essential Boss Bar Options
@@ -33,11 +32,10 @@ This determines how the criteria should be handled. You can read more about the 
 ### Essential Boss Bar Options Example
 
 ```yml
-boss-bars:
-  newbar:
-    weight: 10
-    criteria:
-      - "permission:example.permission"
+newbar:
+  weight: 10
+  criteria:
+    - "permission:example.permission"
 ```
 
 # Animations
@@ -67,18 +65,17 @@ These can include [placeholders](https://github.com/amnoah/BetterScoreboard/wiki
 ### Adding a Title Animation Example
 
 ```yml
-boss-bars:
-  newbar:
-    weight: 10
-    criteria:
-      - "permission:example.permission"
+newbar:
+  weight: 10
+  criteria:
+    - "permission:example.permission"
 
+  text:
+    random: false
+    speed: 100
     text:
-      random: false
-      speed: 100
-      text:
-        - "&1This is a title!"
-        - "&9This is a title!"
+      - "&1This is a title!"
+      - "&9This is a title!"
 ```
 
 ## Adding a Color Animation
@@ -113,26 +110,25 @@ The following are valid options:
 ### Adding a Color Animation Example
 
 ```yml
-boss-bars:
-  newbar:
-    weight: 10
-    criteria:
-      - "permission:example.permission"
+newbar:
+  weight: 10
+  criteria:
+    - "permission:example.permission"
 
+  text:
+    random: false
+    speed: 100
     text:
-      random: false
-      speed: 100
-      text:
-        - "&1This is a title!"
-        - "&9This is a title!"
+      - "&1This is a title!"
+      - "&9This is a title!"
 
+  color:
+    random: false
+    speed: 20
     color:
-      random: false
-      speed: 20
-      color:
-        - "green"
-        - "red"
-        - "white"
+      - "green"
+      - "red"
+      - "white"
 ```
 
 ## Adding a Division Animation
@@ -165,33 +161,32 @@ The following are valid options:
 ### Adding a Division Animation Example
 
 ```yml
-boss-bars:
-  newbar:
-    weight: 10
-    criteria:
-      - "permission:example.permission"
+newbar:
+  weight: 10
+  criteria:
+    - "permission:example.permission"
 
+  text:
+    random: false
+    speed: 100
     text:
-      random: false
-      speed: 100
-      text:
-        - "&1This is a title!"
-        - "&9This is a title!"
+      - "&1This is a title!"
+      - "&9This is a title!"
 
+  color:
+    random: false
+    speed: 20
     color:
-      random: false
-      speed: 20
-      color:
-        - "green"
-        - "red"
-        - "white"
+      - "green"
+      - "red"
+      - "white"
 
+  division:
+    random: true
+    speed: 60
     division:
-      random: true
-      speed: 60
-      division:
-        - 20
-        - 1
+      - 20
+      - 1
 ```
 
 ## Adding a Health Animation
@@ -217,44 +212,43 @@ This is a list of floats that represent the health of the bar. 1.0 is 100% healt
 ### Adding a Health Animation Example
 
 ```yml
-boss-bars:
-  newbar:
-    weight: 10
-    criteria:
-      - "permission:example.permission"
+newbar:
+  weight: 10
+  criteria:
+    - "permission:example.permission"
 
+  text:
+    random: false
+    speed: 100
     text:
-      random: false
-      speed: 100
-      text:
-        - "&1This is a title!"
-        - "&9This is a title!"
+      - "&1This is a title!"
+      - "&9This is a title!"
 
+  color:
+    random: false
+    speed: 20
     color:
-      random: false
-      speed: 20
-      color:
-        - "green"
-        - "red"
-        - "white"
+      - "green"
+      - "red"
+      - "white"
 
+  division:
+    random: true
+    speed: 60
     division:
-      random: true
-      speed: 60
-      division:
-        - 20
-        - 1
+      - 20
+      - 1
 
+  health:
+    random: false
+    speed: 5
     health:
-      random: false
-      speed: 5
-      health:
-        - 1.0
-        - 0.75
-        - 0.5
-        - 0.25
-        - 0.0
-        - 0.25
-        - 0.5
-        - 0.75
+      - 1.0
+      - 0.75
+      - 0.5
+      - 0.25
+      - 0.0
+      - 0.25
+      - 0.5
+      - 0.75
 ```
