@@ -2,14 +2,13 @@
 
 ### Registering
 
-To create a new Scoreboard, we need to add it as a node to the scoreboards node.
+To create a new Scoreboard, we need to add it as a node in the scoreboards.yml file.
 
 ### Creating Example
 
 Example of how to create a new scoreboard:
 ```yml
-scoreboards:
-  newboard:
+newboard:
 ```
 
 ## Essential Scoreboard Options
@@ -33,11 +32,10 @@ This determines how the criteria should be handled. You can read more about the 
 ### Essential Scoreboard Options Example
 
 ```yml
-scoreboards:
-  newboard:
-    weight: 10
-    criteria:
-      - "permission:example.permission"
+newboard:
+  weight: 10
+  criteria:
+    - "permission:example.permission"
 ```
 
 # Title/Lines
@@ -67,18 +65,17 @@ These can include [placeholders](https://github.com/amnoah/BetterScoreboard/wiki
 ### Adding a Title Animation Example
 
 ```yml
-scoreboards:
-  newboard:
-    weight: 10
-    criteria:
-      - "permission:example.permission"
+newboard:
+  weight: 10
+  criteria:
+    - "permission:example.permission"
 
-    title:
-      random: false
-      speed: 100
-      text:
-        - "&1This is a title!"
-        - "&9This is a title!"
+  title:
+    random: false
+    speed: 100
+    text:
+      - "&1This is a title!"
+      - "&9This is a title!"
 ```
 
 ## Adding Lines
@@ -90,20 +87,19 @@ A non-sequential jump will result in lines not being read. (Example: lin1, line2
 ### Adding lines example
 
 ```yml
-scoreboards:
-  newboard:
-    weight: 10
-    criteria:
-      - "permission:example.permission"
+newboard:
+  weight: 10
+  criteria:
+    - "permission:example.permission"
 
-    title:
-      random: false
-      speed: 100
-      text:
-        - "&1This is a title!"
-        - "&9This is a title!"
+  title:
+    random: false
+    speed: 100
+    text:
+      - "&1This is a title!"
+      - "&9This is a title!"
 
-    line1:
+  line1:
 ```
 
 ## Adding Text to Lines
@@ -139,68 +135,67 @@ text:
 ### Adding Line Animations Example
 
 ```yml
-scoreboards:
-  newboard:
-    weight: 10
-    criteria:
-      - "permission:example.permission"
+newboard:
+  weight: 10
+  criteria:
+    - "permission:example.permission"
 
-    title:
+  title:
+    random: false
+    speed: 100
+    text:
+      - "&1This is a title!"
+      - "&9This is a title!"
+
+  line1:
+    left-aligned:
       random: false
+      speed: -1
+      text:
+        - "&1Welcome %displayname%."
+
+  line2:
+    left-aligned:
+      random: false
+      speed: 2000
+      text:
+        - ""
+        - "&4This line updates every &c100 &4seconds."
+
+    right-aligned:
+      random: false
+      speed: 2000
+      text:
+        - "&cThis line updates every &4100 &cseconds."
+        - ""
+
+  line3:
+    right-aligned:
+      random: false
+      speed: 10
+      text:
+        - "&cLine3"
+        - "&bLine3"
+
+  line4:
+    left-aligned:
+      random: true
       speed: 100
       text:
-        - "&1This is a title!"
-        - "&9This is a title!"
+        - "&c&lThis line randomly selects,"
+        - "&b&lWhich is extremely cool,"
+        - "&a&lDont you agree?"
 
-    line1:
-      left-aligned:
-        random: false
-        speed: -1
-        text:
-          - "&1Welcome %displayname%."
+  line5:
+    left-aligned:
+      random: false
+      speed: -1
+      text:
+        - "Your ping is on the right! "
 
-    line2:
-      left-aligned:
-        random: false
-        speed: 2000
-        text:
-          - ""
-          - "&4This line updates every &c100 &4seconds."
-
-      right-aligned:
-        random: false
-        speed: 2000
-        text:
-          - "&cThis line updates every &4100 &cseconds."
-          - ""
-
-    line3:
-      right-aligned:
-        random: false
-        speed: 10
-        text:
-          - "&cLine3"
-          - "&bLine3"
-
-    line4:
-      left-aligned:
-        random: true
-        speed: 100
-        text:
-          - "&c&lThis line randomly selects,"
-          - "&b&lWhich is extremely cool,"
-          - "&a&lDont you agree?"
-
-    line5:
-      left-aligned:
-        random: false
-        speed: -1
-        text:
-          - "Your ping is on the right! "
-
-      right-aligned:
-        random: false
-        speed: 10
-        text:
-        - "&1%ping%"
+    right-aligned:
+      random: false
+      speed: 10
+      text:
+      - "&1%ping%"
 ```
