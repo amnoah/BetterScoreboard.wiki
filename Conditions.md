@@ -12,14 +12,13 @@ A conditional placeholder is a placeholder that will display one set of text if 
 
 ### Registering
 
-To create a new Conditional Placeholder, we need to add it as a node to the conditions node.
+To create a new Conditional Placeholder, we need to add it as a node in the conditions.yml file.
 
 ### Conditional Placeholder Example
 
 Example of how to create a new condition:
 ```yml
-conditions:
-  newcondition:
+newcondition:
 ```
 
 ## Essential Conditional Placeholder Options
@@ -60,14 +59,13 @@ Alternatively, if you would like to check for a permission you could just write 
 
 ## Essential Condition Options Example
 ```yml
-conditions:
-  newcondition:
-    mode: OR
-    yes-result: "&aYou are not in the overworld!"
-    no-result: "&aYou are in the overworld!"
-    criteria:
-      - "%world% -| nether"
-      - "%world% -| end"
+newcondition:
+  mode: OR
+  yes-result: "&aYou are not in the overworld!"
+  no-result: "&aYou are in the overworld!"
+  criteria:
+    - "%world% -| nether"
+    - "%world% -| end"
 ```
 
 ## Creating Conditional Lines
